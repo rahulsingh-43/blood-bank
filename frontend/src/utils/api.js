@@ -1,4 +1,4 @@
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = 'https://blood-bank-fa78.onrender.com/api';
 
 const getHeaders = (token) => ({
   'Content-Type': 'application/json',
