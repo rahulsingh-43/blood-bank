@@ -1,9 +1,8 @@
 {
-    "experimentalServices": {
-        "admin-panel": {
-            "entrypoint": "admin-panel",
-            "routePrefix": "/",
-            "framework": "vite"
-        }
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
     }
+  ]
 }
